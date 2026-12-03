@@ -1,6 +1,6 @@
 # SELO: Robust Semantic Segmentation in Adverse Weather
 
-SELO uses patch similarities from DINOv3 to train an adapter in the third stage of the SegFormer encoder. We evaluate semantic segmentation performance on road scenes from the ACDC dataset.
+SELO is a source-free domain adaptation framework for semantic segmentation in adverse weather. It uses local patch similarities from DINOv3 to train a lightweight adapter in the third stage of the SegFormer encoder. We evaluate SELO on the ACDC dataset across four conditions: fog, night, rain, and snow.
 
 ## Installation
 
