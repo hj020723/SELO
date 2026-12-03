@@ -1,4 +1,4 @@
-# SELO
+# SELO: Robust Semantic Segmentation in Adverse Weather
 
 SELO uses patch similarities from DINOv3 to train an adapter in the third stage of the SegFormer encoder. We evaluate semantic segmentation performance on road scenes from the ACDC dataset.
 
