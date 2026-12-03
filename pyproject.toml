@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selo"
+version = "0.1.0"
+description = "Semantic segmentation adaptation with SegFormer and DINOv3 on ACDC"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.3",
+    "torchvision>=0.18",
+    "numpy>=1.21",
+    "pillow>=9.0",
+    "tqdm>=4.64",
+    "transformers>=4.56",
+    "wandb",
+]
+
+[project.optional-dependencies]
+experiments = ["matplotlib>=3.5", "gradio>=5,<6"]
+
+[project.scripts]
+selo-train = "selo.cli.train:main"
+selo-eval = "selo.cli.evaluate:main"
+selo-diagnose = "selo.cli.diagnose:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["selo", "selo.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"selo.resources" = ["acdc_baseline_metrics.md"]
